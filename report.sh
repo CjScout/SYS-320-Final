@@ -115,7 +115,7 @@ permissions_report() {
 
     # Find files that anyone on the system can write to 
     echo "--- World-Writable Files ---"
-    find "$TARGET" -type f -perm -o+w
+    find "$TARGET" -type f -perm 777
 
     echo ""
     # Find files that run as the file owner, most often root, which is security risk
