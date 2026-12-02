@@ -93,6 +93,7 @@ script_inventory_report() {
         return 1
     fi
 
+    echo ""
     echo "============================="
     echo "    Script Inventory"
     echo "    $dir  |  $(date)"
@@ -126,6 +127,7 @@ script_inventory_report() {
 
 
 user_activity_report() {   
+    echo ""
     echo "============================="
     echo "    User Activity Report"
     echo "    $(date)"
